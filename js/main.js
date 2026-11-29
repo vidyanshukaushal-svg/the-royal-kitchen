@@ -2,14 +2,22 @@
  * THE ROYAL KITCHEN — Main JavaScript File
  * Fictional Restaurant Demonstration Project • Kanpur, India
  * 
- * Implemented Features:
- * - Milestone 3 & 4: Non-intrusive demo button toast feedback
- * - Milestone 5: Dual-criteria interactive food menu filtering with accessible announcements
- * - Milestone 6: Responsive navigation bar, mobile drawer, and floating back-to-filters button
+ * ============================================================================
+ * RESTAURANT CONTACT CONFIGURATION
+ * Change the phone number below to update WhatsApp and Phone booking links
+ * across the entire website.
+ * Format: Country code followed by phone number (no leading '+', spaces, or dashes).
+ * Default placeholder: '91XXXXXXXXXX'
+ * ============================================================================
  */
+const RESTAURANT_PHONE = '91XXXXXXXXXX';
+const WHATSAPP_PREFILLED_MESSAGE = 'Hi, I would like to book a table';
 
 document.addEventListener('DOMContentLoaded', () => {
     console.log('The Royal Kitchen script loaded successfully.');
+
+    // 0. Initialize dynamic contact URLs (WhatsApp & Phone)
+    initContactButtons();
 
     // 1. Initialize responsive header navigation and mobile drawer
     initNavigation();
@@ -23,6 +31,30 @@ document.addEventListener('DOMContentLoaded', () => {
     // 4. Initialize dual-filter food menu (Dietary + Category)
     initMenuFilter();
 });
+
+/**
+ * Synchronizes all WhatsApp and Phone Call buttons to use the RESTAURANT_PHONE variable.
+ * Enables changing the contact number in a single place at the top of this file.
+ */
+function initContactButtons() {
+    const cleanPhone = RESTAURANT_PHONE.replace(/[^0-9X]/g, '');
+    const encodedMsg = encodeURIComponent(WHATSAPP_PREFILLED_MESSAGE);
+    const whatsappUrl = `https://wa.me/${cleanPhone}?text=${encodedMsg}`;
+    const telUrl = `tel:+${cleanPhone}`;
+
+    // Update all WhatsApp buttons
+    document.querySelectorAll('[data-contact="whatsapp"]').forEach(el => {
+        el.setAttribute('href', whatsappUrl);
+    });
+
+    // Update all Call buttons & phone links
+    document.querySelectorAll('[data-contact="call"]').forEach(el => {
+        el.setAttribute('href', telUrl);
+        if (el.classList.contains('footer-phone-link')) {
+            el.textContent = `+${cleanPhone.replace(/^91/, '91 ')}`;
+        }
+    });
+}
 
 /**
  * Initializes the sticky site header navigation and mobile drawer toggle.
@@ -55,7 +87,7 @@ function initNavigation() {
     });
 
     // Close mobile nav when clicking any navigation link
-    const navLinks = nav.querySelectorAll('.nav-link, .mobile-drawer-cta button');
+    const navLinks = nav.querySelectorAll('.nav-link, .mobile-drawer-cta a, .mobile-drawer-cta button');
     navLinks.forEach(link => {
         link.addEventListener('click', () => {
             closeNav();

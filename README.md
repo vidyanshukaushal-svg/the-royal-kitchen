@@ -36,21 +36,15 @@ Built with a **zero-dependency vanilla architecture**, the website highlights ho
 
 ### 1. Cinematic Hero & Brand Narrative
 - **Atmospheric visual hierarchy** balancing warm ivory (`#FAF7F2`), rich espresso (`#231B12`), antique gold (`#C7A77B`), and herbal cardamom (`#4A5D4E`).
-- Direct action prompts including a smooth anchor jump to the menu and simulated table reservation triggers.
+- Direct action prompts including instant **Book on WhatsApp** table reservation, **Call Now** telephony, and smooth anchor scrolling to the menu.
 - Fully fluid typography scales leveraging Google Fonts (*Plus Jakarta Sans* for editorial headings, *Inter* for legible body prose).
 
 ### 2. Signature Dish Spotlight
 - Dedicated editorial showcase for the house signature dish: **Kalonji & Saffron Dum Murgh**.
-- Dual-column layout featuring conceptual braising times, ingredient narratives, pairing suggestions, and culinary craftsmanship details.
+- Dual-column layout featuring ingredient narratives, pairing suggestions, and direct WhatsApp reservation.
 
-### 3. Culinary Heritage & Craftsmanship Pillars
-- **Our Story**: Rich narrative chronicling Kanpur’s patient home-cooking rituals.
-- **Three Core Pillars**:
-  1. *Hand-Roasted Spices* — Whole cumin, black cardamom, and mace pounded daily in small batches.
-  2. *Clay & Iron Slow Cooking* — Gentle heat distribution through cast iron and earthenware pots.
-  3. *Unhurried Hospitality* — Food crafted as an act of heartfelt welcome.
-
-### 4. Interactive 24-Dish Dual-Criteria Food Menu
+### 3. Interactive 24-Dish Dual-Criteria Food Menu
+- Positioned immediately following the signature dish for an intuitive dining browsing flow.
 - **Complete Culinary Diversity**: 24 authentic dishes (12 Pure Vegetarian, 12 Non-Vegetarian).
 - **Dual-Criteria Filtering Engine**:
   - **Dietary Filter**: *All Dishes (24)* | *Pure Vegetarian (12)* | *Non-Vegetarian (12)*.
@@ -58,6 +52,13 @@ Built with a **zero-dependency vanilla architecture**, the website highlights ho
   - Generates **21 unique combined filter states** with real-time DOM card updates and empty-state fallbacks.
 - **Accessible Dynamic Announcements**: Includes an `aria-live="polite"` screen reader status region announcing matching item counts on every filter interaction.
 - **100% Local Authentic Food Photography**: Zero external image CDN dependencies. Every dish photograph is locally hosted, optimized, and framed with custom vegetarian/non-vegetarian indicator badges.
+
+### 4. Culinary Heritage & Craftsmanship Pillars
+- **Our Story**: Concise 2-paragraph narrative chronicling Kanpur’s patient home-cooking rituals.
+- **Three Core Pillars**:
+  1. *Hand-Roasted Spices* — Whole cumin, black cardamom, and mace pounded daily in small batches.
+  2. *Clay & Iron Slow Cooking* — Gentle heat distribution through cast iron and earthenware pots.
+  3. *Unhurried Hospitality* — Food crafted as an act of heartfelt welcome.
 
 ### 5. Floating "Back to Filters" Quick-Jump Button
 - Intelligent viewport scroll tracking via `requestAnimationFrame`.
@@ -67,14 +68,25 @@ Built with a **zero-dependency vanilla architecture**, the website highlights ho
 
 ### 6. Responsive Header & Accessible Mobile Drawer
 - Sticky navigation bar with subtle backdrop blur and border elevation.
+- Instant contact actions: **Book on WhatsApp** and **Call Now** header buttons on desktop, and integrated inside the mobile drawer.
 - Animated mobile hamburger toggle with full `aria-expanded` and `aria-controls` bindings.
 - Accessible drawer supporting Escape key dismissal, click-outside closing, and automatic closure upon anchor selection.
 
-### 7. Non-Intrusive Demonstration Feedback System
-- Clean, floating toast notifications triggered by reservation and dish preview demo buttons.
-- Auto-dismissing timer with manual `×` close button, designed never to obstruct primary content.
+### 7. Mobile Sticky Bottom Booking Bar
+- Persistent bottom action bar on mobile viewports (<= 767px) with instant 1-tap **Call Now** (`tel:`) and **Book on WhatsApp** (`wa.me`) buttons.
+- Styled with backdrop blur and safe-area inset padding.
+- Automatically coordinates with the floating "Back to Filters" button to ensure non-overlapping layout.
 
-### 8. Comprehensive Footer
+### 8. Centralized Contact Configuration
+- Single `RESTAURANT_PHONE` variable at the top of `js/main.js` that automatically synchronizes all WhatsApp URLs and telephone links across desktop and mobile.
+
+### 9. "Find Us" Interactive Location & Opening Hours
+- Embedded responsive Google Maps iframe for Swaroop Nagar, Kanpur (`loading="lazy"`).
+- Direct **"Get Directions"** CTA linking to Google Maps navigation route.
+- Detailed daily opening hours breakdown (Weekday Lunch/Dinner & Weekend Lunch/Dinner).
+- Responsive side-by-side desktop layout, automatically stacking the map below the hours on mobile devices.
+
+### 10. Comprehensive Footer
 - 4-column responsive layout incorporating demo operating hours, reservation inquiries, navigation anchors, copyright notice, and fictional demonstration disclaimers.
 
 ---
@@ -90,8 +102,9 @@ Built with a **zero-dependency vanilla architecture**, the website highlights ho
   - Mobile browser theme-color integration (`#231B12`).
   - `robots.txt` and `sitemap.xml` compliant with search engine specifications.
 - **Image Optimization**:
-  - Explicit `width` and `height` dimensions on all 27 images to eliminate **Cumulative Layout Shift (CLS = 0)**.
-  - Priority-based loading: `loading="eager"` for the above-the-fold Hero, `loading="lazy"` and `decoding="async"` for all below-the-fold images.
+  - **100% Modern WebP Formats**: All 27 content images converted to optimized WebP, reducing total image payload by **27.5%** (from 2.17 MB down to 1.58 MB).
+  - Explicit `width` and `height` dimensions on all 27 images matching container aspect ratios to eliminate **Cumulative Layout Shift (CLS = 0)**.
+  - Priority-based loading: `fetchpriority="high"` for the above-the-fold Hero LCP image, `loading="lazy"` and `decoding="async"` for all below-the-fold images.
   - Multi-tier favicon suite: SVG vector icon + 32x32 PNG fallback + 180x180 Apple Touch Icon.
 
 ---

@@ -42,6 +42,13 @@
 </head>
 
 <body>
+    <!-- Slim Top Announcement / Designer Banner -->
+    <aside class="top-banner" aria-label="Design credit">
+        <div class="container top-banner-container">
+            <span class="top-banner-text">Sample design by Vidyanshu Kaushal</span>
+        </div>
+    </aside>
+
     <!-- 
       NOTE: This is a fictional restaurant demonstration project for web development learning.
       All menu prices, operating hours, addresses, culinary claims, and testimonials are for demo purposes.
@@ -62,22 +69,33 @@
                 <ul class="nav-list">
                     <li class="nav-item"><a href="#hero-section" class="nav-link">Home</a></li>
                     <li class="nav-item"><a href="#signature-section" class="nav-link">Signature</a></li>
-                    <li class="nav-item"><a href="#story-section" class="nav-link">Our Story</a></li>
                     <li class="nav-item"><a href="#menu-section" class="nav-link">Menu</a></li>
+                    <li class="nav-item"><a href="#story-section" class="nav-link">Our Story</a></li>
+                    <li class="nav-item"><a href="#find-us" class="nav-link">Find Us</a></li>
                 </ul>
                 <!-- Mobile Drawer CTA -->
                 <div class="mobile-drawer-cta">
-                    <button type="button" class="btn btn-primary demo-btn" data-action="reserve">
-                        Reserve Table <span class="btn-demo-badge">(Demo)</span>
-                    </button>
+                    <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20would%20like%20to%20book%20a%20table" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-whatsapp" data-contact="whatsapp">
+                        <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.04 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M9.53 7.34C9.36 7.34 9.09 7.4 8.87 7.65C8.64 7.89 8 8.49 8 9.72C8 10.95 8.89 12.14 9.02 12.31C9.14 12.47 10.77 14.98 13.25 16.06C13.84 16.32 14.3 16.47 14.66 16.59C15.26 16.78 15.8 16.75 16.24 16.69C16.72 16.61 17.71 16.08 17.92 15.5C18.13 14.92 18.13 14.43 18.06 14.32C18 14.22 17.85 14.16 17.58 14.03C17.32 13.9 16.03 13.26 15.79 13.18C15.55 13.09 15.38 13.05 15.21 13.3C15.04 13.54 14.55 14.12 14.4 14.3C14.25 14.47 14.1 14.49 13.84 14.36C13.58 14.24 12.74 13.96 11.74 13.07C10.96 12.38 10.43 11.52 10.28 11.27C10.14 11.02 10.27 10.88 10.4 10.75C10.51 10.64 10.66 10.46 10.79 10.31C10.92 10.16 10.96 10.05 11.05 9.88C11.13 9.71 11.09 9.56 11.03 9.44C10.96 9.32 10.47 8.12 10.27 7.63C10.07 7.15 9.87 7.22 9.72 7.21C9.58 7.21 9.41 7.21 9.53 7.34Z"/></svg>
+                        <span>Book on WhatsApp</span>
+                    </a>
+                    <a href="tel:+91XXXXXXXXXX" class="btn btn-secondary btn-call" data-contact="call">
+                        <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <span>Call Now</span>
+                    </a>
                 </div>
             </nav>
 
             <!-- Header Actions -->
             <div class="header-actions">
-                <button type="button" class="btn btn-primary header-reserve-btn demo-btn" data-action="reserve">
-                    Reserve Table <span class="btn-demo-badge">(Demo)</span>
-                </button>
+                <a href="tel:+91XXXXXXXXXX" class="btn btn-secondary header-call-btn btn-call" data-contact="call" aria-label="Call The Royal Kitchen">
+                    <svg class="btn-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <span>Call Now</span>
+                </a>
+                <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20would%20like%20to%20book%20a%20table" target="_blank" rel="noopener noreferrer" class="btn btn-primary header-whatsapp-btn btn-whatsapp" data-contact="whatsapp" aria-label="Book on WhatsApp">
+                    <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.04 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M9.53 7.34C9.36 7.34 9.09 7.4 8.87 7.65C8.64 7.89 8 8.49 8 9.72C8 10.95 8.89 12.14 9.02 12.31C9.14 12.47 10.77 14.98 13.25 16.06C13.84 16.32 14.3 16.47 14.66 16.59C15.26 16.78 15.8 16.75 16.24 16.69C16.72 16.61 17.71 16.08 17.92 15.5C18.13 14.92 18.13 14.43 18.06 14.32C18 14.22 17.85 14.16 17.58 14.03C17.32 13.9 16.03 13.26 15.79 13.18C15.55 13.09 15.38 13.05 15.21 13.3C15.04 13.54 14.55 14.12 14.4 14.3C14.25 14.47 14.1 14.49 13.84 14.36C13.58 14.24 12.74 13.96 11.74 13.07C10.96 12.38 10.43 11.52 10.28 11.27C10.14 11.02 10.27 10.88 10.4 10.75C10.51 10.64 10.66 10.46 10.79 10.31C10.92 10.16 10.96 10.05 11.05 9.88C11.13 9.71 11.09 9.56 11.03 9.44C10.96 9.32 10.47 8.12 10.27 7.63C10.07 7.15 9.87 7.22 9.72 7.21C9.58 7.21 9.41 7.21 9.53 7.34Z"/></svg>
+                    <span>Book on WhatsApp</span>
+                </a>
                 <button type="button" class="mobile-nav-toggle" id="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation menu">
                     <span class="hamburger-bar" aria-hidden="true"></span>
                     <span class="hamburger-bar" aria-hidden="true"></span>
@@ -103,17 +121,22 @@
                         Welcome to The Royal Kitchen. In the heart of Kanpur, we honor slow-food culinary rituals—cooking with cold-pressed oils, freshly ground spices, and unhurried hospitality.
                     </p>
 
-                    <!-- Reusable Button System (Demonstration Mode) -->
-                    <div class="btn-group hero-buttons" role="group" aria-label="Demonstration action buttons">
-                        <button type="button" class="btn btn-primary demo-btn" data-action="reserve">
-                            Reserve a Table <span class="btn-demo-badge">(Demo)</span>
-                        </button>
+                    <!-- Reusable Button System -->
+                    <div class="btn-group hero-buttons" role="group" aria-label="Table booking and menu navigation buttons">
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20would%20like%20to%20book%20a%20table" target="_blank" rel="noopener noreferrer" class="btn btn-primary hero-whatsapp-btn btn-whatsapp" id="hero-whatsapp-btn" data-contact="whatsapp">
+                            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.04 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M9.53 7.34C9.36 7.34 9.09 7.4 8.87 7.65C8.64 7.89 8 8.49 8 9.72C8 10.95 8.89 12.14 9.02 12.31C9.14 12.47 10.77 14.98 13.25 16.06C13.84 16.32 14.3 16.47 14.66 16.59C15.26 16.78 15.8 16.75 16.24 16.69C16.72 16.61 17.71 16.08 17.92 15.5C18.13 14.92 18.13 14.43 18.06 14.32C18 14.22 17.85 14.16 17.58 14.03C17.32 13.9 16.03 13.26 15.79 13.18C15.55 13.09 15.38 13.05 15.21 13.3C15.04 13.54 14.55 14.12 14.4 14.3C14.25 14.47 14.1 14.49 13.84 14.36C13.58 14.24 12.74 13.96 11.74 13.07C10.96 12.38 10.43 11.52 10.28 11.27C10.14 11.02 10.27 10.88 10.4 10.75C10.51 10.64 10.66 10.46 10.79 10.31C10.92 10.16 10.96 10.05 11.05 9.88C11.13 9.71 11.09 9.56 11.03 9.44C10.96 9.32 10.47 8.12 10.27 7.63C10.07 7.15 9.87 7.22 9.72 7.21C9.58 7.21 9.41 7.21 9.53 7.34Z"/></svg>
+                            <span>Book on WhatsApp</span>
+                        </a>
+                        <a href="tel:+91XXXXXXXXXX" class="btn btn-secondary hero-call-btn btn-call" id="hero-call-btn" data-contact="call">
+                            <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <span>Call Now</span>
+                        </a>
                         <a href="#menu-section" class="btn btn-secondary" id="hero-explore-menu-btn">
                             Explore Menu
                         </a>
                     </div>
 
-                    <!-- Micro-Highlights (Demo Content) -->
+                    <!-- Micro-Highlights -->
                     <div class="hero-highlights">
                         <span class="highlight-item">
                             <span class="highlight-dot"></span> Authentic Awadhi Recipes
@@ -124,7 +147,7 @@
                         </span>
                         <span class="highlight-separator">•</span>
                         <span class="highlight-item">
-                            <span class="highlight-dot"></span> Fictional Demo Showcase
+                            <span class="highlight-dot"></span> Awadhi Culinary Heritage
                         </span>
                     </div>
                 </div>
@@ -132,14 +155,7 @@
                 <!-- Right Column: Visual Centerpiece -->
                 <div class="hero-visual">
                     <div class="image-frame hero-frame">
-                        <img 
-                            src="assets/images/hero-dining.jpg" 
-                            alt="Warm Indian table setting with slow-cooked authentic dishes in artisanal ceramic bowls"
-                            class="responsive-image"
-                            width="560" 
-                            height="420"
-                            loading="eager"
-                        >
+                        <img src="assets/images/hero-dining.webp" alt="The Royal Kitchen elegant dining hall in Swaroop Nagar with handcrafted wooden tables, warm amber pendant lighting, and copper tableware" class="responsive-image" width="600" height="450" fetchpriority="high" decoding="async">
                         <div class="image-badge">
                             <span class="badge-text">Slow Cooking • Daily Prep</span>
                         </div>
@@ -157,17 +173,9 @@
                     <!-- Left Column: Editorial Dish Photography -->
                     <div class="signature-visual">
                         <div class="image-frame signature-frame">
-                            <img 
-                                src="assets/images/signature-chicken.jpg" 
-                                alt="Kalonji and Saffron Dum Murgh simmered in an earthenware dish garnished with fresh herbs"
-                                class="responsive-image"
-                                width="520" 
-                                height="400"
-                                loading="lazy"
-                                decoding="async"
-                            >
+                            <img src="assets/images/signature-chicken.webp" alt="Kalonji and Saffron Dum Murgh simmered in an earthenware dish garnished with fresh herbs" class="responsive-image" width="600" height="450" loading="lazy" decoding="async">
                             <div class="image-badge">
-                                <span class="badge-text">Simmered 4 Hours (Concept)</span>
+                                <span class="badge-text">Simmered 4 Hours</span>
                             </div>
                         </div>
                     </div>
@@ -182,7 +190,6 @@
                             <div class="dish-price-tag">
                                 <span class="price-currency">₹</span>
                                 <span class="price-amount">495</span>
-                                <span class="price-demo">(Demo Price)</span>
                             </div>
                         </div>
 
@@ -196,131 +203,22 @@
                         </div>
 
                         <div class="signature-action">
-                            <button type="button" class="btn btn-dark demo-btn" data-action="dine-in">
-                                Dine-in Experience <span class="btn-demo-badge">(Demo)</span>
-                            </button>
-                        </div>
-
-                        <p class="demo-disclaimer-note">
-                            * Note: Dish concept, preparation notes, pricing, and restaurant details are fictional demonstration content for web design practice.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ================================================================
-             SECTION 3: OUR STORY & CULINARY PHILOSOPHY
-             ================================================================ -->
-        <section class="story-section" id="story-section" aria-labelledby="story-heading">
-            <div class="container story-grid">
-                <!-- Left Column: Story Narrative -->
-                <div class="story-content">
-                    <span class="text-tagline">
-                        <span class="tagline-dot"></span> Our Heritage • Kanpur
-                    </span>
-                    <h2 id="story-heading" class="section-title">Born from family kitchens, crafted for today.</h2>
-                    
-                    <p class="story-paragraph">
-                        The Royal Kitchen began with a simple belief: the finest meals are never rushed. In Kanpur, food has always been a quiet language of warmth—generous, richly layered with spice, and shared across full family tables.
-                    </p>
-
-                    <p class="story-paragraph">
-                        We combine the patient dum cooking traditions of Awadh with the comforting familiarity of home-cooked meals. Rather than relying on heavy fats, excess cream, or artificial colors, our kitchen concept prioritizes time: allowing stone-ground spices to bloom in cold-pressed oils and gravies to develop depth through gentle simmering.
-                    </p>
-
-                    <blockquote class="story-quote">
-                        <p class="quote-text">
-                            “True hospitality isn't about grand palaces; it is the feeling of being welcomed into a home where someone spent hours cooking just for you.”
-                        </p>
-                        <cite class="quote-author">— The Royal Kitchen Philosophy (Demo Concept)</cite>
-                    </blockquote>
-                </div>
-
-                <!-- Right Column: Visual Craftsmanship -->
-                <div class="story-visual">
-                    <div class="image-frame story-frame">
-                        <img 
-                            src="assets/images/story-kitchen.jpg" 
-                            alt="Whole heirloom Indian spices including star anise, cinnamon bark, and cardamom in artisanal bowls in warm natural light"
-                            class="responsive-image"
-                            width="540" 
-                            height="440"
-                            loading="lazy"
-                            decoding="async"
-                        >
-                        <div class="image-badge">
-                            <span class="badge-text">Artisanal Spices • Craftsmanship</span>
+                            <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20would%20like%20to%20book%20a%20table" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-whatsapp" data-contact="whatsapp">
+                                <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.04 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M9.53 7.34C9.36 7.34 9.09 7.4 8.87 7.65C8.64 7.89 8 8.49 8 9.72C8 10.95 8.89 12.14 9.02 12.31C9.14 12.47 10.77 14.98 13.25 16.06C13.84 16.32 14.3 16.47 14.66 16.59C15.26 16.78 15.8 16.75 16.24 16.69C16.72 16.61 17.71 16.08 17.92 15.5C18.13 14.92 18.13 14.43 18.06 14.32C18 14.22 17.85 14.16 17.58 14.03C17.32 13.9 16.03 13.26 15.79 13.18C15.55 13.09 15.38 13.05 15.21 13.3C15.04 13.54 14.55 14.12 14.4 14.3C14.25 14.47 14.1 14.49 13.84 14.36C13.58 14.24 12.74 13.96 11.74 13.07C10.96 12.38 10.43 11.52 10.28 11.27C10.14 11.02 10.27 10.88 10.4 10.75C10.51 10.64 10.66 10.46 10.79 10.31C10.92 10.16 10.96 10.05 11.05 9.88C11.13 9.71 11.09 9.56 11.03 9.44C10.96 9.32 10.47 8.12 10.27 7.63C10.07 7.15 9.87 7.22 9.72 7.21C9.58 7.21 9.41 7.21 9.53 7.34Z"/></svg>
+                                <span>Book Table on WhatsApp</span>
+                            </a>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ================================================================
-             SECTION 4: WHAT MAKES US DIFFERENT (3 FEATURE CARDS)
-             ================================================================ -->
-        <section class="pillars-section" id="pillars-section" aria-labelledby="pillars-heading">
-            <div class="container">
-                <!-- Centered Section Header -->
-                <div class="section-header-center">
-                    <span class="text-tagline">
-                        <span class="tagline-dot"></span> Thoughtful Craft
-                    </span>
-                    <h2 id="pillars-heading" class="section-title">What shapes our cooking.</h2>
-                    <p class="section-subtitle">
-                        Three quiet commitments that define the culinary identity of our kitchen concept.
-                    </p>
-                </div>
+        
 
-                <!-- 3-Column Feature Cards Grid -->
-                <div class="pillars-grid">
-                    <!-- Card 1 -->
-                    <article class="pillar-card" aria-label="Feature: Hand-Roasted Spices">
-                        <div class="pillar-marker">01 • DAILY PREP CONCEPT</div>
-                        <h3 class="pillar-title">Hand-Roasted Spices</h3>
-                        <p class="pillar-description">
-                            Whole cumin, coriander seeds, black cardamom, and mace toasted gently over low embers and stone-ground to preserve their natural essential oils and vibrant fragrance.
-                        </p>
-                        <div class="pillar-footer">
-                            <span class="pillar-pill">Stone-ground in small batches (Concept)</span>
-                        </div>
-                    </article>
-
-                    <!-- Card 2 -->
-                    <article class="pillar-card" aria-label="Feature: Clay and Iron Slow Cooking">
-                        <div class="pillar-marker">02 • TRADITIONAL VESSELS</div>
-                        <h3 class="pillar-title">Clay & Iron Slow Cooking</h3>
-                        <p class="pillar-description">
-                            Porous unglazed clay handis and heavy cast-iron kadhais distribute heat slowly and evenly, sealing in natural moisture and imparting a subtle, rustic aroma.
-                        </p>
-                        <div class="pillar-footer">
-                            <span class="pillar-pill">Gentle heat retention (Concept)</span>
-                        </div>
-                    </article>
-
-                    <!-- Card 3 -->
-                    <article class="pillar-card" aria-label="Feature: Unhurried Hospitality">
-                        <div class="pillar-marker">03 • THE EXPERIENCE</div>
-                        <h3 class="pillar-title">Unhurried Hospitality</h3>
-                        <p class="pillar-description">
-                            Dining is an occasion to savor, never a rushed transaction. Our dining room concept in Swaroop Nagar is designed for quiet comfort, where conversations naturally linger.
-                        </p>
-                        <div class="pillar-footer">
-                            <span class="pillar-pill">A peaceful dining concept in Swaroop Nagar</span>
-                        </div>
-                    </article>
-                </div>
-
-                <!-- Demo Content Disclaimer Note -->
-                <p class="demo-disclaimer-note text-center">
-                    * Disclaimer: The Royal Kitchen is a fictional restaurant demonstration project for web design learning. All culinary claims, ingredient sourcing, cooking methods, and location details are conceptual examples.
-                </p>
-            </div>
-        </section>
+        
 
         <!-- ================================================================
-             SECTION 5: THE INTERACTIVE FOOD MENU (24 DISHES)
+             SECTION 3: THE INTERACTIVE FOOD MENU (24 DISHES) (24 DISHES) (24 DISHES)
              ================================================================ -->
         <section class="menu-section" id="menu-section" aria-labelledby="menu-heading">
             <div class="container">
@@ -392,7 +290,7 @@
                     <!-- Dish 1 -->
                     <article class="menu-card" data-diet="veg" data-category="starters">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/paneer-malai-tikka.jpg" alt="Paneer Malai Tikka: grilled cottage cheese steeped in hung curd, green cardamom, and cashew paste" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/paneer-malai-tikka.webp" alt="Paneer Malai Tikka: grilled cottage cheese steeped in hung curd, green cardamom, and cashew paste" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge veg" title="Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Vegetarian"></span>
                             </span>
@@ -400,14 +298,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Paneer Malai Tikka</h3>
-                                <span class="dish-card-price">₹365 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹365</span>
                             </div>
                             <p class="dish-card-desc">
                                 Fresh cottage cheese steeped in hung curd, green cardamom, and cashew paste, lightly charred in the clay tandoor.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Starters & Kebabs</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-paneer-malai-tikka">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -415,7 +312,7 @@
                     <!-- Dish 2 -->
                     <article class="menu-card" data-diet="veg" data-category="starters">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/hara-bhara-kebab.jpg" alt="Hara Bhara Kebab Awadhi: pan-griddled spinach, green peas, and gram flour patties with spices" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/hara-bhara-kebab.webp" alt="Hara Bhara Kebab Awadhi: pan-griddled spinach, green peas, and gram flour patties with spices" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge veg" title="Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Vegetarian"></span>
                             </span>
@@ -423,14 +320,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Hara Bhara Kebab Awadhi</h3>
-                                <span class="dish-card-price">₹325 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹325</span>
                             </div>
                             <p class="dish-card-desc">
                                 Pan-griddled patties of fresh spinach, green peas, and roasted gram flour seasoned with toasted cumin and dry mango.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Starters & Kebabs</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-hara-bhara-kebab">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -438,7 +334,7 @@
                     <!-- Dish 3 -->
                     <article class="menu-card" data-diet="non-veg" data-category="starters">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/murgh-bhatti-tikka.jpg" alt="Murgh Bhatti Tikka: boneless chicken thighs marinated in degi mirch and mustard oil, charred over charcoal" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/murgh-bhatti-tikka.webp" alt="Murgh Bhatti Tikka: boneless chicken thighs marinated in degi mirch and mustard oil, charred over charcoal" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge nonveg" title="Non-Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Non-Vegetarian"></span>
                             </span>
@@ -446,14 +342,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Murgh Bhatti Tikka</h3>
-                                <span class="dish-card-price">₹425 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹425</span>
                             </div>
                             <p class="dish-card-desc">
                                 Boneless country chicken thighs marinated in degi mirch, pounded coriander, and mustard oil, charred over charcoal.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Starters & Kebabs</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-murgh-bhatti-tikka">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -461,7 +356,7 @@
                     <!-- Dish 4 -->
                     <article class="menu-card" data-diet="non-veg" data-category="starters">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/nawabi-galawati-kebab.jpg" alt="Nawabi Galawati Kebab: finely minced mutton infused with potli spices and raw green papaya" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/nawabi-galawati-kebab.webp" alt="Nawabi Galawati Kebab: finely minced mutton infused with potli spices and raw green papaya" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge nonveg" title="Non-Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Non-Vegetarian"></span>
                             </span>
@@ -469,14 +364,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Nawabi Galawati Kebab</h3>
-                                <span class="dish-card-price">₹485 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹485</span>
                             </div>
                             <p class="dish-card-desc">
                                 Finely minced mutton infused with 32 potli spices and raw green papaya, pan-seared to melt smoothly on the palate.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Starters & Kebabs</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-galawati-kebab">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -484,7 +378,7 @@
                     <!-- Dish 5 -->
                     <article class="menu-card" data-diet="non-veg" data-category="starters">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/kakori-mutton-seekh.jpg" alt="Kakori Mutton Seekh: spiced minced lamb skewered and roasted over open coals with butter and rose essence" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/kakori-mutton-seekh.webp" alt="Kakori Mutton Seekh: spiced minced lamb skewered and roasted over open coals with butter and rose essence" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge nonveg" title="Non-Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Non-Vegetarian"></span>
                             </span>
@@ -492,14 +386,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Kakori Mutton Seekh</h3>
-                                <span class="dish-card-price">₹495 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹495</span>
                             </div>
                             <p class="dish-card-desc">
                                 Spiced minced lamb skewered and roasted over open coals, basted with cultured butter and rose petal essence.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Starters & Kebabs</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-kakori-seekh">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -507,7 +400,7 @@
                     <!-- Dish 6 -->
                     <article class="menu-card" data-diet="non-veg" data-category="starters">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/amritsari-fish-tikka.jpg" alt="Amritsari Ajwaini Fish Tikka: fresh river sole fillets marinated in carom seeds, yellow mustard, and chickpea flour" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/amritsari-fish-tikka.webp" alt="Amritsari Ajwaini Fish Tikka: fresh river sole fillets marinated in carom seeds, yellow mustard, and chickpea flour" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge nonveg" title="Non-Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Non-Vegetarian"></span>
                             </span>
@@ -515,14 +408,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Amritsari Ajwaini Fish Tikka</h3>
-                                <span class="dish-card-price">₹465 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹465</span>
                             </div>
                             <p class="dish-card-desc">
                                 Fresh river sole fillets marinated in carom seeds, yellow mustard, and chickpea flour, crisped over high heat.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Starters & Kebabs</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-fish-tikka">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -531,7 +423,7 @@
                     <!-- Dish 7 -->
                     <article class="menu-card" data-diet="veg" data-category="veg-mains">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/dal-bukhara.jpg" alt="Dal Bukhara: whole black lentils slow-cooked overnight over gentle embers with churned butter and tomato reduction" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/dal-bukhara.webp" alt="Dal Bukhara: whole black lentils slow-cooked overnight over gentle embers with churned butter and tomato reduction" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge veg" title="Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Vegetarian"></span>
                             </span>
@@ -539,14 +431,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Dal Bukhara Slow-Simmered</h3>
-                                <span class="dish-card-price">₹385 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹385</span>
                             </div>
                             <p class="dish-card-desc">
                                 Whole black lentils slow-cooked overnight over gentle embers with churned butter and fresh tomato reduction.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Vegetarian Mains</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-dal-bukhara">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -554,7 +445,7 @@
                     <!-- Dish 8 -->
                     <article class="menu-card" data-diet="veg" data-category="veg-mains">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/paneer-lababdar.jpg" alt="Paneer Lababdar: grated and diced cottage cheese in a velvety roasted plum tomato and melon seed gravy" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/paneer-lababdar.webp" alt="Paneer Lababdar: grated and diced cottage cheese in a velvety roasted plum tomato and melon seed gravy" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge veg" title="Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Vegetarian"></span>
                             </span>
@@ -562,14 +453,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Paneer Lababdar</h3>
-                                <span class="dish-card-price">₹415 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹415</span>
                             </div>
                             <p class="dish-card-desc">
                                 Grated and diced paneer in a velvety gravy of roasted plum tomatoes, melon seed paste, and crushed kasoori methi.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Vegetarian Mains</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-paneer-lababdar">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -577,7 +467,7 @@
                     <!-- Dish 9 -->
                     <article class="menu-card" data-diet="veg" data-category="veg-mains">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/dum-aloo-awadhi.jpg" alt="Dum Aloo Awadhi: baby potatoes crisped in mustard oil and simmered in a spiced yogurt and fennel reduction" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/dum-aloo-awadhi.webp" alt="Dum Aloo Awadhi: baby potatoes crisped in mustard oil and simmered in a spiced yogurt and fennel reduction" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge veg" title="Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Vegetarian"></span>
                             </span>
@@ -585,14 +475,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Dum Aloo Awadhi</h3>
-                                <span class="dish-card-price">₹345 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹345</span>
                             </div>
                             <p class="dish-card-desc">
                                 Baby potatoes pricked, crisped in mustard oil, and simmered on gentle dum in a spiced yogurt and fennel reduction.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Vegetarian Mains</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-dum-aloo">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -600,7 +489,7 @@
                     <!-- Dish 10 -->
                     <article class="menu-card" data-diet="veg" data-category="veg-mains">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/subz-handi-nizami.jpg" alt="Subz Handi Nizami: seasonal garden vegetables braised in earthenware with almond paste, green cardamom, and saffron" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/subz-handi-nizami.webp" alt="Subz Handi Nizami: seasonal garden vegetables braised in earthenware with almond paste, green cardamom, and saffron" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge veg" title="Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Vegetarian"></span>
                             </span>
@@ -608,14 +497,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Subz Handi Nizami</h3>
-                                <span class="dish-card-price">₹375 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹375</span>
                             </div>
                             <p class="dish-card-desc">
                                 Seasonal garden vegetables braised in an earthenware pot with toasted almond paste, green cardamom, and saffron.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Vegetarian Mains</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-subz-handi">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -624,7 +512,7 @@
                     <!-- Dish 11 -->
                     <article class="menu-card" data-diet="non-veg" data-category="nonveg-mains">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/kalonji-dum-murgh.jpg" alt="Kalonji & Saffron Dum Murgh: country chicken simmered in stone-ground kalonji, caramelized onion paste, and saffron" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/kalonji-dum-murgh.webp" alt="Kalonji & Saffron Dum Murgh: country chicken simmered in stone-ground kalonji, caramelized onion paste, and saffron" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge nonveg" title="Non-Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Non-Vegetarian"></span>
                             </span>
@@ -632,14 +520,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Kalonji & Saffron Dum Murgh</h3>
-                                <span class="dish-card-price">₹495 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹495</span>
                             </div>
                             <p class="dish-card-desc">
                                 Signature dish: Country chicken simmered for four hours in stone-ground kalonji, caramelized onion paste, and saffron.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Non-Vegetarian Mains</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-kalonji-dum-murgh">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -647,7 +534,7 @@
                     <!-- Dish 12 -->
                     <article class="menu-card" data-diet="non-veg" data-category="nonveg-mains">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/awadhi-murgh-korma.jpg" alt="Awadhi Murgh Korma: bone-in chicken simmered in a silky golden gravy of roasted brown onions, yogurt, and kewra" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/awadhi-murgh-korma.webp" alt="Awadhi Murgh Korma: bone-in chicken simmered in a silky golden gravy of roasted brown onions, yogurt, and kewra" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge nonveg" title="Non-Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Non-Vegetarian"></span>
                             </span>
@@ -655,14 +542,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Awadhi Murgh Korma</h3>
-                                <span class="dish-card-price">₹465 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹465</span>
                             </div>
                             <p class="dish-card-desc">
                                 Bone-in chicken simmered in a silky golden gravy of roasted brown onions, yogurt, green cardamom, and kewra water.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Non-Vegetarian Mains</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-murgh-korma">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -670,7 +556,7 @@
                     <!-- Dish 13 -->
                     <article class="menu-card" data-diet="non-veg" data-category="nonveg-mains">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/gosht-rogan-josh.jpg" alt="Nawabi Gosht Rogan Josh: tender mutton shanks infused with ratan jot, dried Kashmiri red chilies, and whole spices" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/gosht-rogan-josh.webp" alt="Nawabi Gosht Rogan Josh: tender mutton shanks infused with ratan jot, dried Kashmiri red chilies, and whole spices" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge nonveg" title="Non-Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Non-Vegetarian"></span>
                             </span>
@@ -678,14 +564,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Nawabi Gosht Rogan Josh</h3>
-                                <span class="dish-card-price">₹545 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹545</span>
                             </div>
                             <p class="dish-card-desc">
                                 Tender mutton shanks infused with ratan jot (natural alkanet root), dried Kashmiri red chilies, and whole spices.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Non-Vegetarian Mains</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-rogan-josh">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -693,7 +578,7 @@
                     <!-- Dish 14 -->
                     <article class="menu-card" data-diet="non-veg" data-category="nonveg-mains">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/awadhi-nihari-gosht.jpg" alt="Awadhi Nihari Gosht: slow-braised lamb shanks simmered overnight with bone marrow broth, fennel, and ginger juliennes" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/awadhi-nihari-gosht.webp" alt="Awadhi Nihari Gosht: slow-braised lamb shanks simmered overnight with bone marrow broth, fennel, and ginger juliennes" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge nonveg" title="Non-Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Non-Vegetarian"></span>
                             </span>
@@ -701,14 +586,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Awadhi Nihari Gosht</h3>
-                                <span class="dish-card-price">₹575 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹575</span>
                             </div>
                             <p class="dish-card-desc">
                                 Slow-braised lamb shanks simmered overnight with bone marrow broth, roasted fennel, ginger, and cracked black pepper.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Non-Vegetarian Mains</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-nihari-gosht">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -716,7 +600,7 @@
                     <!-- Dish 15 -->
                     <article class="menu-card" data-diet="non-veg" data-category="nonveg-mains">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/river-sole-machhi-curry.jpg" alt="River Sole Machhi Curry: tender river sole poached in fragrant mustard, kalonji, and tomato reduction in a clay bowl" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/river-sole-machhi-curry.webp" alt="River Sole Machhi Curry: tender river sole poached in fragrant mustard, kalonji, and tomato reduction in a clay bowl" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge nonveg" title="Non-Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Non-Vegetarian"></span>
                             </span>
@@ -724,14 +608,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">River Sole Machhi Curry</h3>
-                                <span class="dish-card-price">₹495 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹495</span>
                             </div>
                             <p class="dish-card-desc">
                                 Tender river sole poached in a tangy, fragrant mustard and tomato reduction with fresh curry leaves and green chilies.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Non-Vegetarian Mains</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-machhi-curry">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -739,7 +622,7 @@
                     <!-- Dish 16 -->
                     <article class="menu-card" data-diet="non-veg" data-category="nonveg-mains">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/tawa-jhinga-masala.jpg" alt="Tawa Jhinga Masala: plump curled river prawns tossed in thick spicy red-amber onion-tomato masala in an ornate brass kadai" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/tawa-jhinga-masala.webp" alt="Tawa Jhinga Masala: plump curled river prawns tossed in thick spicy red-amber onion-tomato masala in an ornate brass kadai" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge nonveg" title="Non-Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Non-Vegetarian"></span>
                             </span>
@@ -747,14 +630,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Tawa Jhinga Masala</h3>
-                                <span class="dish-card-price">₹585 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹585</span>
                             </div>
                             <p class="dish-card-desc">
                                 Fresh prawns tossed on a heavy iron griddle with crushed coriander seeds, caramelized garlic, and roasted bell peppers.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Non-Vegetarian Mains</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-tawa-jhinga">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -763,7 +645,7 @@
                     <!-- Dish 17 -->
                     <article class="menu-card" data-diet="veg" data-category="biryani">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/tarkari-dum-biryani.jpg" alt="Nawabi Tarkari Dum Biryani: fragrant aged basmati rice layered with spiced garden vegetables, mint leaves, and saffron milk" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/tarkari-dum-biryani.webp" alt="Nawabi Tarkari Dum Biryani: fragrant aged basmati rice layered with spiced garden vegetables, mint leaves, and saffron milk" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge veg" title="Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Vegetarian"></span>
                             </span>
@@ -771,14 +653,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Nawabi Tarkari Dum Biryani</h3>
-                                <span class="dish-card-price">₹395 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹395</span>
                             </div>
                             <p class="dish-card-desc">
                                 Fragrant aged basmati rice layered with spiced garden vegetables, mint leaves, and saffron milk in a dough-sealed pot.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Biryani & Rice</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-tarkari-biryani">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -786,7 +667,7 @@
                     <!-- Dish 18 -->
                     <article class="menu-card" data-diet="veg" data-category="biryani">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/saffron-jeera-pulao.jpg" alt="Saffron Jeera Pulao: long-grain basmati rice tempered with roasted royal cumin seeds, cloves, and saffron infusion" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/saffron-jeera-pulao.webp" alt="Saffron Jeera Pulao: long-grain basmati rice tempered with roasted royal cumin seeds, cloves, and saffron infusion" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge veg" title="Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Vegetarian"></span>
                             </span>
@@ -794,14 +675,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Saffron Jeera Pulao</h3>
-                                <span class="dish-card-price">₹245 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹245</span>
                             </div>
                             <p class="dish-card-desc">
                                 Long-grain basmati rice tempered with roasted royal cumin seeds, whole cloves, and a delicate saffron infusion.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Biryani & Rice</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-jeera-pulao">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -809,7 +689,7 @@
                     <!-- Dish 19 -->
                     <article class="menu-card" data-diet="non-veg" data-category="biryani">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/murgh-dum-biryani.jpg" alt="Awadhi Murgh Dum Biryani: marinated chicken and aged basmati rice cooked on charcoal dum with golden brown onions and ghee" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/murgh-dum-biryani.webp" alt="Awadhi Murgh Dum Biryani: marinated chicken and aged basmati rice cooked on charcoal dum with golden brown onions and ghee" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge nonveg" title="Non-Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Non-Vegetarian"></span>
                             </span>
@@ -817,14 +697,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Awadhi Murgh Dum Biryani</h3>
-                                <span class="dish-card-price">₹475 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹475</span>
                             </div>
                             <p class="dish-card-desc">
                                 Marinated chicken and aged basmati rice cooked on slow charcoal dum with golden brown onions, kewra, and desi ghee.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Biryani & Rice</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-murgh-biryani">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -832,7 +711,7 @@
                     <!-- Dish 20 -->
                     <article class="menu-card" data-diet="non-veg" data-category="biryani">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/gosht-dum-biryani.jpg" alt="Gosht Dum Biryani: succulent lamb cuts and basmati rice slow-cooked in sealed earthen pots with mace and cardamom" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/gosht-dum-biryani.webp" alt="Gosht Dum Biryani: succulent lamb cuts and basmati rice slow-cooked in sealed earthen pots with mace and cardamom" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge nonveg" title="Non-Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Non-Vegetarian"></span>
                             </span>
@@ -840,14 +719,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Gosht Dum Biryani</h3>
-                                <span class="dish-card-price">₹565 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹565</span>
                             </div>
                             <p class="dish-card-desc">
                                 Succulent lamb cuts and basmati rice slow-cooked in sealed earthen pots with mace, star anise, and whole cardamom.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Biryani & Rice</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-gosht-biryani">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -856,7 +734,7 @@
                     <!-- Dish 21 -->
                     <article class="menu-card" data-diet="veg" data-category="breads">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/garlic-butter-naan.jpg" alt="Garlic Butter Naan: hand-stretched refined wheat bread slapped onto tandoor wall, brushed with butter and garlic" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/garlic-butter-naan.webp" alt="Garlic Butter Naan: hand-stretched refined wheat bread slapped onto tandoor wall, brushed with butter and garlic" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge veg" title="Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Vegetarian"></span>
                             </span>
@@ -864,14 +742,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Garlic Butter Naan</h3>
-                                <span class="dish-card-price">₹95 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹95</span>
                             </div>
                             <p class="dish-card-desc">
                                 Hand-stretched refined wheat bread slapped onto the clay tandoor wall, brushed generously with cultured butter and garlic.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Breads & Sides</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-garlic-naan">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -879,7 +756,7 @@
                     <!-- Dish 22 -->
                     <article class="menu-card" data-diet="veg" data-category="breads">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/burani-garlic-raita.jpg" alt="Burani Garlic Raita: thick chilled curd whipped with golden roasted garlic cloves, roasted cumin, and Himalayan rock salt" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/burani-garlic-raita.webp" alt="Burani Garlic Raita: thick chilled curd whipped with golden roasted garlic cloves, roasted cumin, and Himalayan rock salt" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge veg" title="Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Vegetarian"></span>
                             </span>
@@ -887,14 +764,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Burani Garlic Raita</h3>
-                                <span class="dish-card-price">₹145 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹145</span>
                             </div>
                             <p class="dish-card-desc">
                                 Thick chilled curd whipped with golden roasted garlic cloves, roasted cumin powder, and Himalayan rock salt.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Breads & Sides</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-burani-raita">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -903,7 +779,7 @@
                     <!-- Dish 23 -->
                     <article class="menu-card" data-diet="veg" data-category="desserts">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/shahi-tukda-rabdi.jpg" alt="Shahi Tukda with Rabdi: crisp ghee-toasted bread in saffron sugar syrup, blanketed with slow-reduced malai rabdi and pistachios" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/shahi-tukda-rabdi.webp" alt="Shahi Tukda with Rabdi: crisp ghee-toasted bread in saffron sugar syrup, blanketed with slow-reduced malai rabdi and pistachios" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge veg" title="Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Vegetarian"></span>
                             </span>
@@ -911,14 +787,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Shahi Tukda with Rabdi</h3>
-                                <span class="dish-card-price">₹225 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹225</span>
                             </div>
                             <p class="dish-card-desc">
                                 Crisp ghee-toasted bread steeped in warm saffron sugar syrup, blanketed with slow-reduced malai rabdi and toasted pistachios.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Desserts & Drinks</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-shahi-tukda">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -926,7 +801,7 @@
                     <!-- Dish 24 -->
                     <article class="menu-card" data-diet="veg" data-category="desserts">
                         <div class="menu-card-visual">
-                            <img src="assets/images/menu/kesar-badam-thandai.jpg" alt="Kesar Badam Thandai: chilled full-cream milk blended with almonds, fennel seeds, black pepper, and pure saffron" class="responsive-image" width="360" height="240" loading="lazy" decoding="async">
+                            <img src="assets/images/menu/kesar-badam-thandai.webp" alt="Kesar Badam Thandai: chilled full-cream milk blended with almonds, fennel seeds, black pepper, and pure saffron" class="responsive-image" width="400" height="250" loading="lazy" decoding="async">
                             <span class="diet-badge veg" title="Vegetarian Dish">
                                 <span class="diet-symbol-veg" aria-label="Vegetarian"></span>
                             </span>
@@ -934,14 +809,13 @@
                         <div class="menu-card-body">
                             <div class="menu-card-header">
                                 <h3 class="dish-name">Kesar Badam Thandai</h3>
-                                <span class="dish-card-price">₹175 <small>(Demo)</small></span>
+                                <span class="dish-card-price">₹175</span>
                             </div>
                             <p class="dish-card-desc">
                                 Chilled full-cream milk blended with hand-ground almonds, fennel seeds, watermelon seeds, black pepper, and pure saffron.
                             </p>
                             <div class="menu-card-footer">
                                 <span class="category-pill">Desserts & Drinks</span>
-                                <button type="button" class="btn-dish-preview demo-btn" data-action="preview-kesar-thandai">Preview</button>
                             </div>
                         </div>
                     </article>
@@ -952,11 +826,221 @@
                     <p class="empty-title">No dishes match the selected combination.</p>
                     <p class="empty-sub">Please select a different category or switch to "All Dishes".</p>
                 </div>
+            </div>
+        </section>
 
-                <!-- Fictional Demo Disclaimer -->
-                <p class="demo-disclaimer-note text-center">
-                    * Disclaimer: The Royal Kitchen is a fictional restaurant demonstration project for web design learning. All menu items, recipes, ingredient claims, and prices are conceptual examples.
-                </p>
+        <!-- ================================================================
+             SECTION 4: OUR STORY & CULINARY PHILOSOPHY
+             ================================================================ -->
+        <section class="story-section" id="story-section" aria-labelledby="story-heading">
+            <div class="container story-grid">
+                <!-- Left Column: Story Narrative -->
+                <div class="story-content">
+                    <span class="text-tagline">
+                        <span class="tagline-dot"></span> Our Heritage • Kanpur
+                    </span>
+                    <h2 id="story-heading" class="section-title">Born from family kitchens, crafted for today.</h2>
+                    
+                    <p class="story-paragraph">
+                        The Royal Kitchen began with a simple belief: the finest meals are never rushed. In Kanpur, food has always been a quiet language of warmth—generous, richly layered with spice, and shared across full family tables.
+                    </p>
+
+                    <p class="story-paragraph">
+                        We combine the patient dum cooking traditions of Awadh with the comforting familiarity of home meals. Rather than relying on heavy fats or artificial colors, our kitchen prioritizes time: allowing stone-ground spices to bloom in cold-pressed oils and gravies to develop depth through gentle simmering.
+                    </p>
+                </div>
+
+                <!-- Right Column: Visual Craftsmanship -->
+                <div class="story-visual">
+                    <div class="image-frame story-frame">
+                        <img src="assets/images/story-kitchen.webp" alt="Whole heirloom Indian spices including star anise, cinnamon bark, and cardamom in artisanal bowls in warm natural light" class="responsive-image" width="540" height="405" loading="lazy" decoding="async">
+                        <div class="image-badge">
+                            <span class="badge-text">Artisanal Spices • Craftsmanship</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION 5: WHAT MAKES US DIFFERENT (3 FEATURE CARDS) (3 FEATURE CARDS) (3 FEATURE CARDS)
+             ================================================================ -->
+        <section class="pillars-section" id="pillars-section" aria-labelledby="pillars-heading">
+            <div class="container">
+                <!-- Centered Section Header -->
+                <div class="section-header-center">
+                    <span class="text-tagline">
+                        <span class="tagline-dot"></span> Thoughtful Craft
+                    </span>
+                    <h2 id="pillars-heading" class="section-title">What shapes our cooking.</h2>
+                    <p class="section-subtitle">
+                        Three quiet commitments that define the culinary identity of our kitchen.
+                    </p>
+                </div>
+
+                <!-- 3-Column Feature Cards Grid -->
+                <div class="pillars-grid">
+                    <!-- Card 1 -->
+                    <article class="pillar-card" aria-label="Feature: Hand-Roasted Spices">
+                        <div class="pillar-marker">01 • DAILY PREPARATION</div>
+                        <h3 class="pillar-title">Hand-Roasted Spices</h3>
+                        <p class="pillar-description">
+                            Whole cumin, coriander seeds, black cardamom, and mace toasted gently over low embers and stone-ground to preserve their natural essential oils and vibrant fragrance.
+                        </p>
+                        <div class="pillar-footer">
+                            <span class="pillar-pill">Stone-ground in small batches</span>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="pillar-card" aria-label="Feature: Clay and Iron Slow Cooking">
+                        <div class="pillar-marker">02 • TRADITIONAL VESSELS</div>
+                        <h3 class="pillar-title">Clay & Iron Slow Cooking</h3>
+                        <p class="pillar-description">
+                            Porous unglazed clay handis and heavy cast-iron kadhais distribute heat slowly and evenly, sealing in natural moisture and imparting a subtle, rustic aroma.
+                        </p>
+                        <div class="pillar-footer">
+                            <span class="pillar-pill">Gentle heat retention</span>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="pillar-card" aria-label="Feature: Unhurried Hospitality">
+                        <div class="pillar-marker">03 • THE EXPERIENCE</div>
+                        <h3 class="pillar-title">Unhurried Hospitality</h3>
+                        <p class="pillar-description">
+                            Dining is an occasion to savor, never a rushed transaction. Our dining room in Swaroop Nagar is designed for quiet comfort, where conversations naturally linger.
+                        </p>
+                        <div class="pillar-footer">
+                            <span class="pillar-pill">A peaceful dining sanctuary in Swaroop Nagar</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION 6: FIND US & OPERATING HOURS
+             Location: Swaroop Nagar, Kanpur with Interactive Map & Direct Actions
+             ================================================================ -->
+        <section class="find-us-section" id="find-us" aria-labelledby="find-us-heading">
+            <div class="container">
+                <div class="find-us-header text-center">
+                    <span class="text-tagline">
+                        <span class="tagline-dot"></span> Visit Our Restaurant • Kanpur
+                    </span>
+                    <h2 id="find-us-heading" class="section-title">Find Us in Swaroop Nagar</h2>
+                    <p class="section-subtitle">
+                        Experience the warmth of authentic Awadhi culinary tradition in the heart of Kanpur. Visit us for lunch or dinner, or get directions below.
+                    </p>
+                </div>
+
+                <div class="find-us-grid">
+                    <!-- Column 1: Opening Hours & Location Info -->
+                    <div class="find-us-info-card">
+                        <!-- Address Block -->
+                        <div class="info-block location-block">
+                            <div class="info-block-icon" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div class="info-block-body">
+                                <h3 class="info-block-title">Restaurant Location</h3>
+                                <p class="info-address-text">
+                                    <strong>The Royal Kitchen</strong><br>
+                                    Main Boulevard, Swaroop Nagar<br>
+                                    Kanpur, Uttar Pradesh 208002
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Opening Hours Block -->
+                        <div class="info-block hours-block">
+                            <div class="info-block-icon" aria-hidden="true">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            </div>
+                            <div class="info-block-body">
+                                <h3 class="info-block-title">Opening Hours</h3>
+                                <div class="hours-schedule">
+                                    <div class="schedule-card">
+                                        <div class="schedule-head">
+                                            <span class="schedule-badge">Mon – Fri</span>
+                                            <span class="schedule-days-label">Weekdays</span>
+                                        </div>
+                                        <div class="schedule-shifts">
+                                            <div class="shift-item">
+                                                <span class="shift-name">Lunch</span>
+                                                <span class="shift-time">12:30 PM – 3:30 PM</span>
+                                            </div>
+                                            <div class="shift-item">
+                                                <span class="shift-name">Dinner</span>
+                                                <span class="shift-time">7:00 PM – 11:00 PM</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="schedule-card weekend-card">
+                                        <div class="schedule-head">
+                                            <span class="schedule-badge weekend-badge">Sat – Sun</span>
+                                            <span class="schedule-days-label">Weekends</span>
+                                        </div>
+                                        <div class="schedule-shifts">
+                                            <div class="shift-item">
+                                                <span class="shift-name">Lunch</span>
+                                                <span class="shift-time">12:00 PM – 4:00 PM</span>
+                                            </div>
+                                            <div class="shift-item">
+                                                <span class="shift-name">Dinner</span>
+                                                <span class="shift-time">7:00 PM – 11:30 PM</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons: Get Directions & Contact -->
+                        <div class="find-us-actions">
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=Swaroop+Nagar,+Kanpur,+Uttar+Pradesh" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-directions" aria-label="Get directions to Swaroop Nagar, Kanpur on Google Maps">
+                                <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+                                <span>Get Directions</span>
+                            </a>
+                            <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20would%20like%20to%20book%20a%20table" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-contact="whatsapp" aria-label="Book on WhatsApp">
+                                <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.04 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M9.53 7.34C9.36 7.34 9.09 7.4 8.87 7.65C8.64 7.89 8 8.49 8 9.72C8 10.95 8.89 12.14 9.02 12.31C9.14 12.47 10.77 14.98 13.25 16.06C13.84 16.32 14.3 16.47 14.66 16.59C15.26 16.78 15.8 16.75 16.24 16.69C16.72 16.61 17.71 16.08 17.92 15.5C18.13 14.92 18.13 14.43 18.06 14.32C18 14.22 17.85 14.16 17.58 14.03C17.32 13.9 16.03 13.26 15.79 13.18C15.55 13.09 15.38 13.05 15.21 13.3C15.04 13.54 14.55 14.12 14.4 14.3C14.25 14.47 14.1 14.49 13.84 14.36C13.58 14.24 12.74 13.96 11.74 13.07C10.96 12.38 10.43 11.52 10.28 11.27C10.14 11.02 10.27 10.88 10.4 10.75C10.51 10.64 10.66 10.46 10.79 10.31C10.92 10.16 10.96 10.05 11.05 9.88C11.13 9.71 11.09 9.56 11.03 9.44C10.96 9.32 10.47 8.12 10.27 7.63C10.07 7.15 9.87 7.22 9.72 7.21C9.58 7.21 9.41 7.21 9.53 7.34Z"/></svg>
+                                <span>Book on WhatsApp</span>
+                            </a>
+                            <a href="tel:+91XXXXXXXXXX" class="btn btn-secondary btn-call" data-contact="call" aria-label="Call The Royal Kitchen">
+                                <svg class="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                <span>Call Now</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Google Maps Embed (Stacks below on mobile) -->
+                    <div class="find-us-map-card">
+                        <div class="map-container">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14285.83416955071!2d80.30903328221876!3d26.473177651042718!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399c381d6f51cb75%3A0xe5a3aa69818b82ff!2sSwaroop%20Nagar%2C%20Kanpur%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1716900000000!5m2!1sen!2sin"
+                                width="600"
+                                height="450"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Google Maps interactive map showing Swaroop Nagar, Kanpur location of The Royal Kitchen"
+                                aria-label="Interactive map for The Royal Kitchen in Swaroop Nagar, Kanpur">
+                            </iframe>
+                        </div>
+                        <div class="map-card-footer">
+                            <span class="map-location-badge">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                Swaroop Nagar, Kanpur, Uttar Pradesh
+                            </span>
+                            <a href="https://www.google.com/maps/search/?api=1&query=Swaroop+Nagar,+Kanpur" target="_blank" rel="noopener noreferrer" class="map-external-link">
+                                Open in Google Maps ↗
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
@@ -982,13 +1066,13 @@
                 </p>
                 <div class="footer-location-badge">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                    <span>Swaroop Nagar, Kanpur, Uttar Pradesh (Demo Location)</span>
+                    <span>Swaroop Nagar, Kanpur, Uttar Pradesh</span>
                 </div>
             </div>
 
             <!-- Col 2: Demo Operating Hours -->
             <div class="footer-hours-col">
-                <h3 class="footer-col-title">Operating Hours <small class="demo-tag">(Demo)</small></h3>
+                <h3 class="footer-col-title">Operating Hours</h3>
                 <ul class="footer-hours-list">
                     <li>
                         <span class="day-label">Monday – Friday</span>
@@ -1006,21 +1090,28 @@
             <!-- Col 3: Demo Contact Details -->
             <div class="footer-contact-col">
                 <h3 class="footer-col-title">Reservations & Inquiries</h3>
-                <p class="footer-contact-note">All contact details below are for web demonstration purposes:</p>
+                <p class="footer-contact-note">Reservations & inquiries:</p>
                 <ul class="footer-contact-list">
                     <li>
-                        <strong>Phone (Demo):</strong>
-                        <a href="tel:+915120000000" class="footer-link">+91 512 000 0000</a>
+                        <strong>Phone:</strong>
+                        <a href="tel:+91XXXXXXXXXX" class="footer-link footer-phone-link" data-contact="call">+91 XXXXXXXXXX</a>
                     </li>
                     <li>
-                        <strong>Email (Demo):</strong>
+                        <strong>Email:</strong>
                         <a href="mailto:demo@royalkitchen-kanpur.example.com" class="footer-link">demo@royalkitchen-kanpur.example.com</a>
                     </li>
                     <li>
                         <strong>Table Booking:</strong>
-                        <button type="button" class="btn btn-secondary btn-sm footer-reserve-btn demo-btn" data-action="reserve">
-                            Reserve Table <span class="btn-demo-badge">(Demo)</span>
-                        </button>
+                        <div class="footer-booking-actions">
+                            <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20would%20like%20to%20book%20a%20table" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm footer-whatsapp-btn btn-whatsapp" data-contact="whatsapp">
+                                <svg class="btn-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.04 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M9.53 7.34C9.36 7.34 9.09 7.4 8.87 7.65C8.64 7.89 8 8.49 8 9.72C8 10.95 8.89 12.14 9.02 12.31C9.14 12.47 10.77 14.98 13.25 16.06C13.84 16.32 14.3 16.47 14.66 16.59C15.26 16.78 15.8 16.75 16.24 16.69C16.72 16.61 17.71 16.08 17.92 15.5C18.13 14.92 18.13 14.43 18.06 14.32C18 14.22 17.85 14.16 17.58 14.03C17.32 13.9 16.03 13.26 15.79 13.18C15.55 13.09 15.38 13.05 15.21 13.3C15.04 13.54 14.55 14.12 14.4 14.3C14.25 14.47 14.1 14.49 13.84 14.36C13.58 14.24 12.74 13.96 11.74 13.07C10.96 12.38 10.43 11.52 10.28 11.27C10.14 11.02 10.27 10.88 10.4 10.75C10.51 10.64 10.66 10.46 10.79 10.31C10.92 10.16 10.96 10.05 11.05 9.88C11.13 9.71 11.09 9.56 11.03 9.44C10.96 9.32 10.47 8.12 10.27 7.63C10.07 7.15 9.87 7.22 9.72 7.21C9.58 7.21 9.41 7.21 9.53 7.34Z"/></svg>
+                                <span>Book on WhatsApp</span>
+                            </a>
+                            <a href="tel:+91XXXXXXXXXX" class="btn btn-secondary btn-sm footer-call-btn btn-call" data-contact="call">
+                                <svg class="btn-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                <span>Call Now</span>
+                            </a>
+                        </div>
                     </li>
                 </ul>
             </div>
@@ -1031,9 +1122,10 @@
                 <ul class="footer-nav-list">
                     <li><a href="#hero-section" class="footer-link">Home Overview</a></li>
                     <li><a href="#signature-section" class="footer-link">Signature Dum Murgh</a></li>
+                    <li><a href="#menu-section" class="footer-link">24-Dish Food Menu</a></li>
                     <li><a href="#story-section" class="footer-link">Our Heritage & Craft</a></li>
                     <li><a href="#pillars-section" class="footer-link">Culinary Pillars</a></li>
-                    <li><a href="#menu-section" class="footer-link">24-Dish Food Menu</a></li>
+                    <li><a href="#find-us" class="footer-link">Find Us & Hours</a></li>
                 </ul>
             </div>
         </div>
@@ -1041,13 +1133,25 @@
         <!-- Bottom Bar -->
         <div class="container footer-bottom">
             <p class="copyright-text">
-                © 2026 The Royal Kitchen. All rights reserved. • Fictional Restaurant Demonstration Project
+                © 2026 The Royal Kitchen. All rights reserved.
             </p>
             <p class="footer-disclaimer">
-                * Disclaimer: The Royal Kitchen is a demonstration website created for web development and design portfolio showcase. All recipes, dishes, prices, hours, and addresses are fictional examples.
+                Sample restaurant design by Vidyanshu Kaushal. All recipes, menu items, and brand details are presented for demonstration purposes.
             </p>
         </div>
     </footer>
+
+    <!-- Mobile Sticky Bottom Booking Bar (Fixed on mobile devices <= 767px) -->
+    <nav class="mobile-sticky-bar" id="mobile-sticky-bar" aria-label="Quick booking actions">
+        <a href="tel:+91XXXXXXXXXX" class="sticky-action-btn sticky-call-btn" data-contact="call" aria-label="Call The Royal Kitchen">
+            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>Call Now</span>
+        </a>
+        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%2C%20I%20would%20like%20to%20book%20a%20table" target="_blank" rel="noopener noreferrer" class="sticky-action-btn sticky-whatsapp-btn" data-contact="whatsapp" aria-label="Book a table on WhatsApp">
+            <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.04 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M9.53 7.34C9.36 7.34 9.09 7.4 8.87 7.65C8.64 7.89 8 8.49 8 9.72C8 10.95 8.89 12.14 9.02 12.31C9.14 12.47 10.77 14.98 13.25 16.06C13.84 16.32 14.3 16.47 14.66 16.59C15.26 16.78 15.8 16.75 16.24 16.69C16.72 16.61 17.71 16.08 17.92 15.5C18.13 14.92 18.13 14.43 18.06 14.32C18 14.22 17.85 14.16 17.58 14.03C17.32 13.9 16.03 13.26 15.79 13.18C15.55 13.09 15.38 13.05 15.21 13.3C15.04 13.54 14.55 14.12 14.4 14.3C14.25 14.47 14.1 14.49 13.84 14.36C13.58 14.24 12.74 13.96 11.74 13.07C10.96 12.38 10.43 11.52 10.28 11.27C10.14 11.02 10.27 10.88 10.4 10.75C10.51 10.64 10.66 10.46 10.79 10.31C10.92 10.16 10.96 10.05 11.05 9.88C11.13 9.71 11.09 9.56 11.03 9.44C10.96 9.32 10.47 8.12 10.27 7.63C10.07 7.15 9.87 7.22 9.72 7.21C9.58 7.21 9.41 7.21 9.53 7.34Z"/></svg>
+            <span>Book on WhatsApp</span>
+        </a>
+    </nav>
 
     <!-- Main JavaScript file (deferred to ensure HTML is parsed first) -->
     <script src="js/main.js" defer></script>
