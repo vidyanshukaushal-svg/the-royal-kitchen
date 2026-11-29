@@ -78,7 +78,8 @@ Built with a **zero-dependency vanilla architecture**, the website highlights ho
 - Automatically coordinates with the floating "Back to Filters" button to ensure non-overlapping layout.
 
 ### 8. Centralized Contact Configuration
-- Single `RESTAURANT_PHONE` variable at the top of `js/main.js` that automatically synchronizes all WhatsApp URLs and telephone links across desktop and mobile.
+- `RESTAURANT_PHONE`: Synchronizes all customer-facing WhatsApp URLs and telephone links across desktop and mobile.
+- `DESIGNER_PHONE`: Configures the clickable top announcement banner directing inquiries to the web designer via WhatsApp.
 
 ### 9. "Find Us" Interactive Location & Opening Hours
 - Embedded responsive Google Maps iframe for Swaroop Nagar, Kanpur (`loading="lazy"`).

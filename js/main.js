@@ -3,15 +3,20 @@
  * Fictional Restaurant Demonstration Project • Kanpur, India
  * 
  * ============================================================================
- * RESTAURANT CONTACT CONFIGURATION
- * Change the phone number below to update WhatsApp and Phone booking links
+ * RESTAURANT & DESIGNER CONTACT CONFIGURATION
+ * Change the phone numbers below to update WhatsApp and Phone booking links
  * across the entire website.
  * Format: Country code followed by phone number (no leading '+', spaces, or dashes).
- * Default placeholder: '91XXXXXXXXXX'
+ * Default restaurant placeholder: '91XXXXXXXXXX'
+ * Designer contact: '916394326606'
  * ============================================================================
  */
 const RESTAURANT_PHONE = '91XXXXXXXXXX';
 const WHATSAPP_PREFILLED_MESSAGE = 'Hi, I would like to book a table';
+
+// Designer Contact (for Top Announcement Banner)
+const DESIGNER_PHONE = '916394326606';
+const DESIGNER_WHATSAPP_MESSAGE = 'Hi, I saw your sample restaurant website and want one for my business';
 
 document.addEventListener('DOMContentLoaded', () => {
     console.log('The Royal Kitchen script loaded successfully.');
@@ -53,6 +58,14 @@ function initContactButtons() {
         if (el.classList.contains('footer-phone-link')) {
             el.textContent = `+${cleanPhone.replace(/^91/, '91 ')}`;
         }
+    });
+
+    // Update Designer Top Banner WhatsApp link
+    const cleanDesignerPhone = DESIGNER_PHONE.replace(/[^0-9]/g, '');
+    const designerMsg = encodeURIComponent(DESIGNER_WHATSAPP_MESSAGE);
+    const designerUrl = `https://wa.me/${cleanDesignerPhone}?text=${designerMsg}`;
+    document.querySelectorAll('[data-contact="designer-whatsapp"]').forEach(el => {
+        el.setAttribute('href', designerUrl);
     });
 }
 
